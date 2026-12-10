@@ -53,6 +53,8 @@ pi install git:github.com/ferr079/humanizer-fr
 
 **À la main :** copier `SKILL.md` dans `~/.claude/skills/humanizer-fr/` (ou dans le `.claude/skills/` d'un projet). Le fichier se suffit à lui-même.
 
+**En ligne :** [exécuter `humanizer-fr` dans le navigateur](https://socialistic.ai/fr/skill/humanizer-fr-fd9f4e?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink) sur un texte collé ou un fichier, sans plugin ni dossier de skill local.
+
 ## Utilisation
 
 Le skill se déclenche quand on demande d'« humaniser » un texte français, de « retirer le ton IA » ou de le « rendre plus naturel » :
