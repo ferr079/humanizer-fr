@@ -1,5 +1,24 @@
 # Journal des modifications
 
+## 3.0.0
+
+Rebasée sur `blader/humanizer` v5.0.2 (v4.1.0 comprise).
+
+**Changement de comportement :** un texte collé revient réécrit, seul, sans brouillon ni liste de motifs. Demandez « montre les corrections » pour une courte explication, ou « relis sans réécrire » pour un avis sans modification. Si vous extrayez la version finale de l'ancienne réponse en trois parties, adaptez votre usage ou restez en 2.1.0.
+
+- Nouvelle section « Ce qu'il faut protéger », qui passe avant tous les motifs : citations directes recopiées mot pour mot, chiffres, classements et incertitudes gardés, conclusion de l'auteur laissée intacte même si elle paraît fausse.
+- Écart maintenu avec l'original : la règle « n'inventez rien » reste. L'original peut ajouter un fait qu'il sait vrai ; ce skill ne le fait pas.
+- Le skill n'ajoute plus de réaction à la place de l'auteur. La 2.1.0 le permettait dans un texte personnel.
+- Textes informels (messages, coups de gueule, avis) : minuscules, abréviations, fragments et colère restent. Il faut deux signes sans rapport, ou un résidu de chatbot (§22), pour corriger, et seulement dans le passage touché.
+- Tirets (§8) : l'interdiction générale disparaît, comme dans l'original. Le signe est la répétition ; une pause voulue par l'auteur reste. Les intervalles et notations établies (20–25 °C, p. 12–18) ne sont plus touchés.
+- Un échantillon de voix ne sert qu'au style : ce qu'il raconte ne doit pas passer dans le texte rendu. Exemple ajouté.
+- Exemples « À garder » ajoutés à six motifs (§1, §5, §8, §13, §17, §22), pour montrer quand ne pas corriger.
+- §2 : « Au final » et « En fin de compte » en conclusion. §4 : « le plus dur, c'est… », « la partie qui compte ».
+- §17 : l'exemple qui coupait deux médias sur quatre et le nombre d'abonnés perdait des faits ; il devient un exemple à garder.
+- §28 : « au final » retiré de la liste des anglicismes.
+- Relecture : le skill cherche les motifs dans sa propre réécriture et compare les citations caractère par caractère.
+- `tests/corrections.md` : cas de contrôle en français, adaptés de l'original.
+
 ## 2.1.0
 
 Rebasée sur `blader/humanizer` v4.0.0.

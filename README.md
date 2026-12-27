@@ -30,11 +30,11 @@ C'est une adaptation, pas une traduction. Les exemples sont réécrits en franç
 
 - **Guillemets** : en français, « » avec espaces insécables est la norme. Les guillemets droits ou anglais sont le signe à repérer, à l'inverse de l'anglais.
 - **Majuscules** : le Title Case n'existe pas en français ; seuls la première lettre d'un titre et les noms propres prennent la majuscule.
-- **Tirets** : l'incise entre tirets espacés est correcte en français, mais le skill suit la règle de l'original et n'en laisse aucun, sauf si votre propre écriture en contient.
+- **Tirets** : l'incise entre tirets espacés est correcte en français. Le skill corrige les tirets en série et laisse une pause voulue.
 
-Un écart de fond : depuis sa v4.0.0, l'original peut ajouter un détail précis qu'il sait vrai quand le texte est générique. Ce skill ne le fait pas. Il n'ajoute aucun fait qui ne vienne ni du texte ni de vous.
+Un écart de fond : depuis sa v4.0.0, l'original peut ajouter un fait qu'il sait vrai, même absent du texte. Ce skill ne le fait pas. Il n'ajoute aucun fait qui ne vienne ni du texte ni de vous.
 
-Le skill est rebasé sur `blader/humanizer` v4.0.0. Le détail des versions est dans [`CHANGELOG.md`](./CHANGELOG.md).
+Le skill est rebasé sur `blader/humanizer` v5.0.2. Le détail des versions est dans [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Installation
 
@@ -65,6 +65,16 @@ Relis cet article et enlève le ton IA : ./brouillons/mon-article.md
 Réécris ce paragraphe pour qu'il sonne comme moi. Mon échantillon de
 référence : ./echantillons/ma-voix.md
 ```
+
+Un texte collé revient réécrit, prêt à copier, sans commentaire. Pour autre chose, demandez-le :
+
+| Demande | Résultat |
+|---|---|
+| « Humanise ce texte » | Le texte final, seul |
+| « Humanise ce texte et montre les corrections » | Le texte final et une courte explication |
+| « Relis sans réécrire » | Un avis, sans modification |
+
+Les citations, les chiffres et la conclusion de l'auteur ne bougent pas. Un message informel garde ses minuscules, ses abréviations et sa colère. Si le texte n'a besoin de rien, il revient tel quel.
 
 Avec un échantillon de votre écriture (un billet, un courriel soigné, une note), le skill aligne le résultat sur votre style plutôt que sur un français neutre. Sur un fichier, il ne modifie que la prose : le code, les commandes, les chemins et les métadonnées restent intacts.
 
